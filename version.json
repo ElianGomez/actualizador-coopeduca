@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
-  "titulo": "Nuevo flujo",
+  "version": "1.6.1",
+  "titulo": "Correccion de errores",
   "size": "84.60 MB",
-  "fecha": "20/06/2026",
-  "changelog": "• Nuevo flujo y mejora para poder escanear estudiantes con la nueva cedula",
-  "descarga": "https://github.com/ElianGomez/actualizador-coopeduca/releases/download/v1.6.0/Coopeduca_v1.6.0.zip",
+  "fecha": "26/10/2026",
+  "changelog": "• Correccion de error que hacia que al abrir el formulario de estudiantes cargaba informacion de un estudiante",
+  "descarga": "https://github.com/ElianGomez/actualizador-coopeduca/releases/download/v1.6.1/Coopeduca_v1.6.1.zip",
   "ejecutable": "COOPEDUCA.exe",
   "lanzarArgs": "",
   "preKill": ["COOPEDUCA"]
