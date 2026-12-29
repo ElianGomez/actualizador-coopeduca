@@ -1,10 +1,10 @@
 {
-  "version": "1.6.1",
-  "titulo": "Correccion de errores",
+  "version": "1.7.0",
+  "titulo": "Correccion de errores y Modificacion de reporte ",
   "size": "84.60 MB",
-  "fecha": "26/10/2026",
-  "changelog": "• Correccion de error que hacia que al abrir el formulario de estudiantes cargaba informacion de un estudiante",
-  "descarga": "https://github.com/ElianGomez/actualizador-coopeduca/releases/download/v1.6.1/Coopeduca_v1.6.1.zip",
+  "fecha": "29/12/2026",
+  "changelog": "• Correccion de error que no permitia consultar datos en consulta de Detalle de jornada, y modificacion de dato en consulta de jornadas impartidas",
+  "descarga": "https://github.com/ElianGomez/actualizador-coopeduca/releases/download/v1.7.0/Coopeduca_v1.7.0.zip",
   "ejecutable": "COOPEDUCA.exe",
   "lanzarArgs": "",
   "preKill": ["COOPEDUCA"]
